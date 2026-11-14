@@ -48,6 +48,12 @@ As of 2026-11-14: **80 non-fork repos** and **54 forks**. The [full index](PROJE
 
 ## 🔀 Open-source practice
 
+### CAD redraw from existing drawings
+
+[AutoCAD DWG / image redraw skills](https://github.com/bullshitAI52/autocad-dwg-redraw-skill) · [Upstream project](https://github.com/pengxiaoan/autocad-dwg-redraw-skill)
+
+Start from actual DWG entities when available, or separate readable dimensions from estimates when using images. Two skills and supporting scripts help rebuild and compare drawings. The DWG route requires Windows, AutoCAD and Python dependencies; installing a skill does not install a CAD engine or prove dimensional accuracy.
+
 [闲鱼监控修复版 / Local runtime fixes](https://github.com/bullshitAI52/ai-goofish-monitor/tree/fix/local-runtime-reliability) · [修改说明 / Change notes](https://github.com/bullshitAI52/ai-goofish-monitor/blob/fix/local-runtime-reliability/MODIFICATIONS.md)
 
 Other forks, including PerkRadar and muse-protocol, are listed separately in the [fork index](PROJECT_INDEX.md#forks). Refer to each upstream project for authorship and license terms.

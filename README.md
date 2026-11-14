@@ -48,6 +48,12 @@
 
 ## 🔀 开源学习与实践
 
+### CAD 重绘：有原图，帮你重新画并检查
+
+[AutoCAD DWG / 图片重绘技能](https://github.com/bullshitAI52/autocad-dwg-redraw-skill) · [原作者项目](https://github.com/pengxiaoan/autocad-dwg-redraw-skill)
+
+有 DWG，就先读原图的线、块、文字和尺寸；只有截图或扫描件，就先分清哪些尺寸看得清、哪些只是估计，再重画并对照检查。仓库包含两个技能及配套脚本。DWG 路线需要 Windows、AutoCAD 和相应 Python 环境；技能不是 CAD 软件，也不保证图片能恢复成尺寸完全准确的施工图。
+
 [闲鱼监控修复版 / Local runtime fixes](https://github.com/bullshitAI52/ai-goofish-monitor/tree/fix/local-runtime-reliability) · [修改说明 / Change notes](https://github.com/bullshitAI52/ai-goofish-monitor/blob/fix/local-runtime-reliability/MODIFICATIONS.md)
 
 PerkRadar、muse-protocol 等派生仓库统一放在 [Fork 索引](PROJECT_INDEX.md#forks)，便于区分学习参考与个人项目。来源、修改内容和使用条件以各仓库说明为准。
