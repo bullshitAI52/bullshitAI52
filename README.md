@@ -23,10 +23,13 @@
 
 | 项目 | 内容 |
 | --- | --- |
-| [yangmao-wall](https://github.com/bullshitAI52/yangmao-wall) | 优惠情报聚合与分类展示 |
+| [er-ci-han-shu](https://github.com/bullshitAI52/er-ci-han-shu) | 二次函数入门互动页：拖动 a/b/c 滑杆看抛物线变化（GitHub Pages） |
+| [daily-divination-web](https://github.com/bullshitAI52/daily-divination-web) | 日常占卜网页版：单文件、浏览器本地真实排盘（GitHub Pages） |
+| [cards](https://github.com/bullshitAI52/cards) | 电子贺卡成品：按收卡人分目录部署（GitHub Pages） |
+| [kids-math-space](https://github.com/bullshitAI52/kids-math-space) | 小孩数学空间源码：知识卡卡墙与练习 |
+| [domain-migration-manager](https://github.com/bullshitAI52/domain-migration-manager) | 自研域名迁移 CLI：Cloudflare DNS + HTTPS + Nginx，带预览与回滚（MIT） |
 | [ai-price-agg](https://github.com/bullshitAI52/ai-price-agg) | AI 订阅与账号商品信息聚合比价 |
-| [first-exam-downloader](https://github.com/bullshitAI52/first-exam-downloader) | 试卷下载器程序归档与使用说明 |
-| [photo-document-enhancer](https://github.com/bullshitAI52/photo-document-enhancer) | 浏览器本地图片去色、增白与去阴影 |
+| [yangmao-wall](https://github.com/bullshitAI52/yangmao-wall) | 优惠情报聚合与分类展示 |
 
 信息聚合类项目用于整理来源与展示信息，不代表对第三方商品或服务的背书。
 
@@ -44,7 +47,7 @@
 | [👤 个人主页与简历](PROJECT_INDEX.md#profile) | 3 |
 | [🗃️ 其他与待完善说明](PROJECT_INDEX.md#other) | 0 |
 
-截至 2026-11-14，已整理 **80 个非 Fork 仓库**、**54 个 Fork 仓库**。[完整索引](PROJECT_INDEX.md)标注了归档状态；非 Fork 不等于全部原创。
+截至 2026-12-03，账号下共有 **199 个仓库**：公开 167 个（**87 个非 Fork**、**80 个 Fork**）、私有 32 个，其中 **24 个已归档**。[完整索引](PROJECT_INDEX.md)（2026-11-14 整理）标注了归档状态；非 Fork 不等于全部原创。
 
 ## 🔀 开源学习与实践
 
