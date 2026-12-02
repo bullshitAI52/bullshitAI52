@@ -4,21 +4,21 @@
 
 本页仅整理公开仓库。非 Fork 表示 GitHub 未标记派生关系，不等于全部原创；使用方式、成熟度和许可证以各仓库说明为准。已归档仓库单独标注。
 
-整理日期：2026-11-14。共 **{len(repos)}** 个公开仓库：**{len(source)}** 个非 Fork、**{len(forks)}** 个 Fork。
+整理日期：2026-12-03。共 **167** 个公开仓库：**87** 个非 Fork、**80** 个 Fork（本页 Fork 区收录其中 54 个）。
 
 ## 分类导航
 
 | 方向 | 非 Fork 仓库数 |
 | --- | ---: |
 | [🏗️ 工程设计与 CAD](#engineering) | 10 |
-| [📚 教育学习与 AI 阅卷](#education) | 21 |
+| [📚 教育学习与 AI 阅卷](#education) | 23 |
 | [🎥 音视频、字幕与媒体处理](#media) | 10 |
 | [🖼️ 图片、文档与办公工具](#documents) | 10 |
 | [🏢 物业运营、排班与业务管理](#operations) | 8 |
-| [🧰 AI 创作、开发与系统工具](#ai-tools) | 9 |
-| [📊 数据采集与信息分析](#data) | 9 |
+| [🧰 AI 创作、开发与系统工具](#ai-tools) | 10 |
+| [📊 数据采集与信息分析](#data) | 10 |
 | [👤 个人主页与简历](#profile) | 3 |
-| [🗃️ 其他与待完善说明](#other) | 0 |
+| [🗃️ 其他与待完善说明](#other) | 3 |
 | [🔀 Fork：开源学习与二次开发](#forks) | 54 |
 
 <a id="engineering"></a>
@@ -65,6 +65,8 @@
 | [smartgrader-v2](https://github.com/bullshitAI52/smartgrader-v2) | AI 阅卷与作业辅导系统 v2：支持双模型、OCR 识别、自动判分和错题分析。 | 未归档 |
 | [tri-proof-assist](https://github.com/bullshitAI52/tri-proof-assist) | 基于 Tauri 与 React 的三角形几何证明辅助工具。 | 未归档 |
 | [word-spelling-practice](https://github.com/bullshitAI52/word-spelling-practice) | 网页端英语单词拼写练习工具。 | 未归档 |
+| [er-ci-han-shu](https://github.com/bullshitAI52/er-ci-han-shu) | 二次函数入门互动学习页：可拖动 a/b/c 滑杆看抛物线变化，含公式推导与随机练习，GitHub Pages 在线版。 | 未归档 |
+| [kids-math-space](https://github.com/bullshitAI52/kids-math-space) | 小孩数学知识卡空间源码：88 张知识卡、分类筛选与配套练习，含 VPS 部署与付费层脚本。 | 未归档 |
 
 <a id="media"></a>
 
@@ -130,6 +132,7 @@
 | [proxy-import-hub](https://github.com/bullshitAI52/proxy-import-hub) | Unified private sharing portal for Surge, Shadowrocket and v2rayN | 未归档 |
 | [software-residue-cleanup-tools](https://github.com/bullshitAI52/software-residue-cleanup-tools) | 专业软件与 CAD 残留清理工具的 Windows EXE 归档，附下载链接和 SHA-256 校验值；未运行验证。 | 未归档 |
 | [turing-clicker](https://github.com/bullshitAI52/turing-clicker) | 图灵点击器源码归档：Windows WPF 图像识别与自动化点击工具 | 未归档 |
+| [muse-canvas](https://github.com/bullshitAI52/muse-canvas) | 节点式无限画布生图工作流（多图画布空间源码）：节点连线组织图片生成流程。 | 未归档 |
 
 <a id="data"></a>
 
@@ -146,6 +149,7 @@
 | [trending-daily-hot](https://github.com/bullshitAI52/trending-daily-hot) | 多平台热点信息聚合与微信定时推送工具。 | 未归档 |
 | [twitter-data-cleaner](https://github.com/bullshitAI52/twitter-data-cleaner) | 批量清洗 Twitter/X CSV：保留中文内容，移除日文、非中文文本和链接，并输出多种格式。 | 未归档 |
 | [yangmao-wall](https://github.com/bullshitAI52/yangmao-wall) | 羊毛情报墙：整合 PerkRadar 并补齐 18 个来源五组分类的优惠情报聚合，配套静态情报墙空间。只做信息聚合。 | 未归档 |
+| [ma-shang-dao](https://github.com/bullshitAI52/ma-shang-dao) | 「马上到」实时公交空间源码：多城市公交/地铁到站查询、到站画布与路线规划。 | 未归档 |
 
 <a id="profile"></a>
 
@@ -163,6 +167,9 @@
 
 | 项目 | 用途 | 状态 |
 | --- | --- | --- |
+| [cards](https://github.com/bullshitAI52/cards) | 电子贺卡成品仓库：按收卡人分目录存放成品贺卡，GitHub Pages 发布。 | 未归档 |
+| [daily-divination-web](https://github.com/bullshitAI52/daily-divination-web) | 日常占卜网页版：单文件静态应用，十三种术数真实排盘，GitHub Pages 发布。 | 未归档 |
+| [orbit-defense](https://github.com/bullshitAI52/orbit-defense) | 游戏作品《星际守卫》（孩子做的）。 | 未归档 |
 
 <a id="forks"></a>
 
@@ -175,36 +182,36 @@
 
 | 仓库 | 简介 | 状态 |
 | --- | --- | --- |
-| [.github](https://github.com/bullshitAI52/.github) | 尚未填写项目简介，请查看仓库内容。 | 未归档 |
+| [.github](https://github.com/bullshitAI52/.github) | 尚未填写项目简介，请查看仓库内容。 | 已归档 |
 | [1024RegisterTool](https://github.com/bullshitAI52/1024RegisterTool) | 1024注册码工具,暗码破解工具 | 未归档 |
-| [ai-goofish-monitor](https://github.com/bullshitAI52/ai-goofish-monitor) | 一个基于 Playwright 和AI过滤分析的闲鱼多任务实时监控与智能分析工具，配备了功能完善的 Web 管理界面。 | 未归档 |
+| [ai-goofish-monitor](https://github.com/bullshitAI52/ai-goofish-monitor) | 一个基于 Playwright 和AI过滤分析的闲鱼多任务实时监控与智能分析工具，配备了功能完善的 Web 管理界面。 | 已归档 |
 | [autocad-dwg-redraw-skill](https://github.com/bullshitAI52/autocad-dwg-redraw-skill) | 尚未填写项目简介，请查看仓库内容。 | 未归档 |
 | [book-to-skill](https://github.com/bullshitAI52/book-to-skill) | Turn any technical book PDF into a Claude Code skill — ready to study, reference, and use while you work. | 未归档 |
 | [ChinaTextbook](https://github.com/bullshitAI52/ChinaTextbook) | 所有小初高、大学PDF教材。 | 未归档 |
 | [cn-math-taxonomy](https://github.com/bullshitAI52/cn-math-taxonomy) | 中小学知识图谱 + 前置诊断：数学（一–九年级、高中必修与选择性必修）+ 英语（小学、初中），课标对齐、人教版，1244 知识点、5123 题、自适应诊断 | 未归档 |
 | [cobalt](https://github.com/bullshitAI52/cobalt) | best way to save what you love | 未归档 |
 | [cockpit-tools](https://github.com/bullshitAI52/cockpit-tools) |  🚀 通用 AI IDE 账号管理工具：支持 Antigravity | 未归档 |
-| [ContactsManager](https://github.com/bullshitAI52/ContactsManager) | 一款基于 Wails v2 构建的现代化员工信息管理平台，集成了完善的人员信息管理功能，支持员工档案管理、数据分析统计、智能备份恢复等特性，为用户提供高效、安全、易用的人事管理解决方案。 | 未归档 |
-| [CoreInject](https://github.com/bullshitAI52/CoreInject) | 美好世界你我相伴。同性恋🏳️‍🌈看过来，在这里找到我们的最爱！ | 未归档 |
-| [cozeworkflows](https://github.com/bullshitAI52/cozeworkflows) | coze 的200+工作流合集汇总，一直更新 | 未归档 |
-| [CV](https://github.com/bullshitAI52/CV) | A resume template written in Markdown,Yaml JSON auto generates github-pages website &amp; PDF by Jekyll. 在线简历生成模板(超高兼容可导PDF) | 未归档 |
+| [ContactsManager](https://github.com/bullshitAI52/ContactsManager) | 一款基于 Wails v2 构建的现代化员工信息管理平台，集成了完善的人员信息管理功能，支持员工档案管理、数据分析统计、智能备份恢复等特性，为用户提供高效、安全、易用的人事管理解决方案。 | 已归档 |
+| [CoreInject](https://github.com/bullshitAI52/CoreInject) | 美好世界你我相伴。同性恋🏳️‍🌈看过来，在这里找到我们的最爱！ | 已归档 |
+| [cozeworkflows](https://github.com/bullshitAI52/cozeworkflows) | coze 的200+工作流合集汇总，一直更新 | 已归档 |
+| [CV](https://github.com/bullshitAI52/CV) | A resume template written in Markdown,Yaml JSON auto generates github-pages website &amp; PDF by Jekyll. 在线简历生成模板(超高兼容可导PDF) | 已归档 |
 | [daily_stock_analysis](https://github.com/bullshitAI52/daily_stock_analysis) | LLM驱动的 A/H股智能分析器，多数据源行情 + 实时新闻 + Gemini 决策仪表盘 + 多渠道推送，零成本，纯白嫖，定时运行 | 未归档 |
-| [diff-excel](https://github.com/bullshitAI52/diff-excel) | Excel文件对比工具 | 未归档 |
+| [diff-excel](https://github.com/bullshitAI52/diff-excel) | Excel文件对比工具 | 已归档 |
 | [DocTransform](https://github.com/bullshitAI52/DocTransform) | Excel到Word数据映射应用程序 | 未归档 |
 | [DwgSearch](https://github.com/bullshitAI52/DwgSearch) | Batch search and replace text in DWG files without opening AutoCAD | 未归档 |
-| [Excel--](https://github.com/bullshitAI52/Excel--) | 尚未填写项目简介，请查看仓库内容。 | 未归档 |
-| [Faster-Whisper-TransWithAI-ChickenRice](https://github.com/bullshitAI52/Faster-Whisper-TransWithAI-ChickenRice) | 尚未填写项目简介，请查看仓库内容。 | 未归档 |
+| [Excel--](https://github.com/bullshitAI52/Excel--) | 尚未填写项目简介，请查看仓库内容。 | 已归档 |
+| [Faster-Whisper-TransWithAI-ChickenRice](https://github.com/bullshitAI52/Faster-Whisper-TransWithAI-ChickenRice) | 尚未填写项目简介，请查看仓库内容。 | 已归档 |
 | [google-pro-helper](https://github.com/bullshitAI52/google-pro-helper) | 尚未填写项目简介，请查看仓库内容。 | 未归档 |
 | [GPTSession2CPAandSub2API](https://github.com/bullshitAI52/GPTSession2CPAandSub2API) | 尚未填写项目简介，请查看仓库内容。 | 未归档 |
 | [guizang-ppt-skill](https://github.com/bullshitAI52/guizang-ppt-skill) | guizang-ppt-skill | 未归档 |
 | [Handwriting-sim-rs](https://github.com/bullshitAI52/Handwriting-sim-rs) | 手写模拟器（Rust 版）：基于 Tauri 2 + Vue 3 与纯 Rust 笔画扰动引擎的高性能手写体生成工具。支持区域框选、多页文档底图、错字模拟与 PDF 导出，跨 Windows | 未归档 |
-| [InCloudGitHub](https://github.com/bullshitAI52/InCloudGitHub) | 自动扫描 GitHub 仓库，发现泄露的 AI API 密钥和敏感信息 | 未归档 |
-| [InjectLib](https://github.com/bullshitAI52/InjectLib) | 你知道我要说什么 | 未归档 |
+| [InCloudGitHub](https://github.com/bullshitAI52/InCloudGitHub) | 自动扫描 GitHub 仓库，发现泄露的 AI API 密钥和敏感信息 | 已归档 |
+| [InjectLib](https://github.com/bullshitAI52/InjectLib) | 你知道我要说什么 | 已归档 |
 | [interior-design-prompt-optimizer](https://github.com/bullshitAI52/interior-design-prompt-optimizer) | 中文室内设计提示词优化技能：将客户户型与装修需求转化为效果图和房屋漫游动画提示词 | 未归档 |
-| [InvoiceLayoutAndPrinting](https://github.com/bullshitAI52/InvoiceLayoutAndPrinting) | 自用发票排版打印工具，目前仅支持纵向单页两张发票布局，调用微软edge浏览器来实现打印（后续可能会实现自写打印页面） | 未归档 |
+| [InvoiceLayoutAndPrinting](https://github.com/bullshitAI52/InvoiceLayoutAndPrinting) | 自用发票排版打印工具，目前仅支持纵向单页两张发票布局，调用微软edge浏览器来实现打印（后续可能会实现自写打印页面） | 已归档 |
 | [iztro](https://github.com/bullshitAI52/iztro) | ⭐This is a lightweight kit for generating astrolabes for Zi Wei Dou Shu (The Purple Star Astrology), an ancient Chinese astrology. It allows you to obtain your horoscope and personality analysis. 支持多语言轻量级获取紫微斗数排盘信息的javascript开源库。 | 未归档 |
-| [lx-music-desktop](https://github.com/bullshitAI52/lx-music-desktop) | 一个基于 electron 的音乐软件 | 未归档 |
-| [markitdown](https://github.com/bullshitAI52/markitdown) | Python tool for converting files and office documents to Markdown. | 未归档 |
+| [lx-music-desktop](https://github.com/bullshitAI52/lx-music-desktop) | 一个基于 electron 的音乐软件 | 已归档 |
+| [markitdown](https://github.com/bullshitAI52/markitdown) | Python tool for converting files and office documents to Markdown. | 已归档 |
 | [media-downloader](https://github.com/bullshitAI52/media-downloader) | 🎬 智能媒体下载器 - 根据用户描述自动搜索和下载图片、视频片段 | 未归档 |
 | [muse-protocol](https://github.com/bullshitAI52/muse-protocol) | muse.ai 注册与邀请码兑换协议研究（纯 HTTP Python 实现） | 未归档 |
 | [muse-skills](https://github.com/bullshitAI52/muse-skills) | 300 条 Muse 技能：每条一句话痛点 + 三步做法，点开就能用 | 未归档 |
@@ -216,17 +223,17 @@
 | [PerkRadar](https://github.com/bullshitAI52/PerkRadar) | PerkRadar — A self-hosted deals aggregator that fetches freebies, limited-time offers, and discounts from multiple sources every two hours, with source status tracking, expiration handling, and personal bookmarks. | 未归档 |
 | [qimen](https://github.com/bullshitAI52/qimen) |  奇门遁甲在线排盘(转盘) | 未归档 |
 | [sherlock](https://github.com/bullshitAI52/sherlock) | Hunt down social media accounts by username across social networks | 未归档 |
-| [short-video-factory](https://github.com/bullshitAI52/short-video-factory) | 一键生成产品营销与泛内容短视频，AI批量自动剪辑，高颜值跨平台桌面端工具 One click generation of product marketing and general content short videos, AI batch automatic cliping, beautiful cross platform desktop tool | 未归档 |
-| [social-auto-upload](https://github.com/bullshitAI52/social-auto-upload) | 自动化上传视频到社交媒体：抖音、小红书、视频号、tiktok、youtube、bilibili | 未归档 |
+| [short-video-factory](https://github.com/bullshitAI52/short-video-factory) | 一键生成产品营销与泛内容短视频，AI批量自动剪辑，高颜值跨平台桌面端工具 One click generation of product marketing and general content short videos, AI batch automatic cliping, beautiful cross platform desktop tool | 已归档 |
+| [social-auto-upload](https://github.com/bullshitAI52/social-auto-upload) | 自动化上传视频到社交媒体：抖音、小红书、视频号、tiktok、youtube、bilibili | 已归档 |
 | [solidcraft](https://github.com/bullshitAI52/solidcraft) | SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP. | 未归档 |
-| [stock-scanner](https://github.com/bullshitAI52/stock-scanner) | 开源量化分析 | 未归档 |
+| [stock-scanner](https://github.com/bullshitAI52/stock-scanner) | 开源量化分析 | 已归档 |
 | [taibu](https://github.com/bullshitAI52/taibu) | 🔮 高精度AI算命工具，涵盖八字、紫微斗数、六爻、梅花易数、奇门遁甲、大六壬、小六壬、占星术、太乙神数、塔罗、MBTI、面相手相、合盘配对、每日/每月运势、周公解梦等。支持MCP服务和Skills | 未归档 |
-| [teaching-plan-analytic-geometry](https://github.com/bullshitAI52/teaching-plan-analytic-geometry) | 研究如何让大语言模型生成高中解析几何教案 | 未归档 |
+| [teaching-plan-analytic-geometry](https://github.com/bullshitAI52/teaching-plan-analytic-geometry) | 研究如何让大语言模型生成高中解析几何教案 | 已归档 |
 | [Tweet-Style-Mimic](https://github.com/bullshitAI52/Tweet-Style-Mimic) | 尚未填写项目简介，请查看仓库内容。 | 未归档 |
 | [twitter-web-exporter](https://github.com/bullshitAI52/twitter-web-exporter) | Export tweets, bookmarks, lists and much more from Twitter(X) web app. (推文/书签/收藏/列表导出工具) | 未归档 |
 | [wloc](https://github.com/bullshitAI52/wloc) | 修改 Apple 网络定位（gs-loc）返回坐标 · 支持 Surge | 未归档 |
 | [x-algorithm](https://github.com/bullshitAI52/x-algorithm) | Algorithm powering the For You feed on X | 未归档 |
-| [yt-dlp](https://github.com/bullshitAI52/yt-dlp) | A feature-rich command-line audio/video downloader | 未归档 |
+| [yt-dlp](https://github.com/bullshitAI52/yt-dlp) | A feature-rich command-line audio/video downloader | 已归档 |
 | [Zhu-junwei](https://github.com/bullshitAI52/Zhu-junwei) | 尚未填写项目简介，请查看仓库内容。 | 未归档 |
 | [ziwei-doushu](https://github.com/bullshitAI52/ziwei-doushu) | 紫微斗数开源排盘引擎 — 基于倪海厦《天纪》体系，含完整排盘算法、四化系统、格局知识库、古籍原文数据 | 未归档 |
 

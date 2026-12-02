@@ -38,14 +38,14 @@
 | 方向 | 公开非 Fork 仓库 |
 | --- | ---: |
 | [🏗️ 工程设计与 CAD](PROJECT_INDEX.md#engineering) | 10 |
-| [📚 教育学习与 AI 阅卷](PROJECT_INDEX.md#education) | 21 |
+| [📚 教育学习与 AI 阅卷](PROJECT_INDEX.md#education) | 23 |
 | [🎥 音视频、字幕与媒体处理](PROJECT_INDEX.md#media) | 10 |
 | [🖼️ 图片、文档与办公工具](PROJECT_INDEX.md#documents) | 10 |
 | [🏢 物业运营、排班与业务管理](PROJECT_INDEX.md#operations) | 8 |
-| [🧰 AI 创作、开发与系统工具](PROJECT_INDEX.md#ai-tools) | 9 |
-| [📊 数据采集与信息分析](PROJECT_INDEX.md#data) | 9 |
+| [🧰 AI 创作、开发与系统工具](PROJECT_INDEX.md#ai-tools) | 10 |
+| [📊 数据采集与信息分析](PROJECT_INDEX.md#data) | 10 |
 | [👤 个人主页与简历](PROJECT_INDEX.md#profile) | 3 |
-| [🗃️ 其他与待完善说明](PROJECT_INDEX.md#other) | 0 |
+| [🗃️ 其他与待完善说明](PROJECT_INDEX.md#other) | 3 |
 
 截至 2026-12-03，账号下共有 **199 个仓库**：公开 167 个（**87 个非 Fork**、**80 个 Fork**）、私有 32 个，其中 **24 个已归档**。[完整索引](PROJECT_INDEX.md)（2026-11-14 整理）标注了归档状态；非 Fork 不等于全部原创。
 
