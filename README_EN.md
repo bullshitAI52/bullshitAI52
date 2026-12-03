@@ -12,24 +12,24 @@ I work in spatial design (retail stores, exhibitions and commercial interiors) a
 
 | Project | What it does |
 | --- | --- |
-| [CAD text tools](https://github.com/bullshitAI52/cad-text-tools) | Utilities for CAD drawings: extract text from drawings, repair font issues, and batch-process attributes of dynamic blocks |
-| [AI + CAD tutorial](https://github.com/bullshitAI52/codex-cad-tutorial) | A hands-on guide to generating parametric CAD models from natural language with Codex and sending them to a 3D printer — workflow walkthrough, copy-ready prompts, pitfalls, and (new) runnable build123d example scripts for a Möbius strip, an L-bracket and a lidded storage box |
-| [Retail layout auto-planner](https://github.com/bullshitAI52/retail-auto-plan-design) | Turns brand layout rules (Anta, Nike) into floor plans automatically: a vector layout solver places fixtures without collisions, then generates dimensioned DXF drawings and SVG previews. The end-to-end pipeline — store size + brand in, drawing out — was completed and verified in December 2026 |
-| [AI grading & tutoring](https://github.com/bullshitAI52/smartgrader-v2) | AI marking system for schoolwork: OCR recognition of handwritten answers, dual-model grading (Gemini + Qwen), automatic scoring and error analysis |
-| [VideoFrame](https://github.com/bullshitAI52/VideoFrame) | Search local surveillance footage with natural language: describe the scene or time clue you are looking for and find the matching frames |
-| [Video dubbing & subtitles](https://github.com/bullshitAI52/video-dubbing-editor) | A dubbing pipeline prototype: voice separation → Whisper transcription → styled translation → XTTS-v2 voice cloning → lip-sync → bilingual subtitles and final compositing |
+| [CAD text tools](https://github.com/bullshitAI52/cad-text-tools) | Drawing text garbled or stuck in the file? This batch-fixes fonts and pulls the text out, so you don’t have to edit drawings one by one |
+| [AI + CAD tutorial](https://github.com/bullshitAI52/codex-cad-tutorial) | Say one sentence and AI builds a 3D model you can actually print — a step-by-step handbook with copy-ready prompts, common pitfalls, and runnable examples (a Möbius strip, an L-bracket, a lidded storage box) |
+| [Retail layout auto-planner](https://github.com/bullshitAI52/retail-auto-plan-design) | Enter the store size, pick a brand (Anta, Nike), and shelves, counters and fitting rooms are placed for you — dimensioned floor plan out, no hand-drawing. The full pipeline was completed and verified in December 2026 |
+| [AI grading & tutoring](https://github.com/bullshitAI52/smartgrader-v2) | Snap a photo of homework: it reads the handwriting, marks right and wrong, and explains the mistakes — no page-by-page marking by hand |
+| [VideoFrame](https://github.com/bullshitAI52/VideoFrame) | Too much footage to scrub through? Describe the scene you’re looking for and it finds the moment for you |
+| [Video dubbing & subtitles](https://github.com/bullshitAI52/video-dubbing-editor) | Speech in a video becomes text, gets translated, and is re-voiced in a cloned voice, with bilingual subtitles — the whole dubbing chain in one pipeline |
 
 ## 🆕 Recent projects
 
 | Project | What it is |
 | --- | --- |
-| [er-ci-han-shu](https://github.com/bullshitAI52/er-ci-han-shu) | An interactive introduction to quadratic functions: drag the a/b/c sliders and watch the parabola, axis of symmetry and vertex update live, with worked formula steps and randomized practice. Live demo: [GitHub Pages](https://bullshitai52.github.io/er-ci-han-shu/) |
-| [daily-divination-web](https://github.com/bullshitAI52/daily-divination-web) | A single-file web app for daily divination: thirteen traditional methods (BaZi, Zi Wei, tarot-style draws and more) computed for real in the browser — no server, no sign-up. Live demo: [GitHub Pages](https://bullshitai52.github.io/daily-divination-web/) |
-| [cards](https://github.com/bullshitAI52/cards) | Finished 3D greeting cards, one folder per recipient — flip-open foil cards with music, scratch-off messages and wax-seal animations, published via [GitHub Pages](https://bullshitai52.github.io/cards/) |
-| [kids-math-space](https://github.com/bullshitAI52/kids-math-space) | Source of a kids’ math knowledge-card wall: 88 illustrated cards across 10 categories with practice questions, plus a self-hosted deployment and an optional ¥5 membership layer |
-| [domain-migration-manager](https://github.com/bullshitAI52/domain-migration-manager) | My own domain-migration CLI for small Linux VPS projects (MIT): Cloudflare DNS A records + acme.sh HTTPS + Nginx site + systemd environment, with preview, checks and local rollback |
-| [ai-price-agg](https://github.com/bullshitAI52/ai-price-agg) | Price comparison for AI subscriptions and account products, aggregated from public listing sources (information only — nothing is sold or ordered) |
-| [yangmao-wall](https://github.com/bullshitAI52/yangmao-wall) | A deals and freebies intelligence wall: multiple sources collected on a schedule, deduplicated and browsable by category |
+| [er-ci-han-shu](https://github.com/bullshitAI52/er-ci-han-shu) | Drag the sliders and watch the parabola change, with every formula step worked out live — built so a kid just gets it. Live demo: [GitHub Pages](https://bullshitai52.github.io/er-ci-han-shu/) |
+| [daily-divination-web](https://github.com/bullshitAI52/daily-divination-web) | One web page that computes BaZi, Zi Wei and eleven other traditional charts for real, right in your browser — no sign-up, nothing to install. Live demo: [GitHub Pages](https://bullshitai52.github.io/daily-divination-web/) |
+| [cards](https://github.com/bullshitAI52/cards) | 3D greeting cards for friends: they flip open, play music and hide a scratch-off message — send the link in chat and it just opens. Published via [GitHub Pages](https://bullshitai52.github.io/cards/) |
+| [kids-math-space](https://github.com/bullshitAI52/kids-math-space) | 88 big, colorful math knowledge cards with pictures and practice questions — tap a card to learn, tap again to practice |
+| [domain-migration-manager](https://github.com/bullshitAI52/domain-migration-manager) | Moving a website to a new domain means changing a pile of settings; this packs it into one command that previews first and can roll back if something goes wrong (MIT) |
+| [ai-price-agg](https://github.com/bullshitAI52/ai-price-agg) | Collects AI subscription prices from all over into one place, so you can compare before you pay and not overpay |
+| [yangmao-wall](https://github.com/bullshitAI52/yangmao-wall) | Deals and free stuff, collected automatically onto one wall — worth a scroll before you buy anything |
 
 Information-aggregation projects only organize and display listings from their sources; inclusion is not an endorsement of any third-party product or provider.
 

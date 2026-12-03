@@ -12,24 +12,24 @@
 
 | 项目 | 用途 |
 | --- | --- |
-| [CAD 文字处理工具](https://github.com/bullshitAI52/cad-text-tools) | 文字提取、字体修复与动态块属性处理 |
-| [AI + CAD 实操教程](https://github.com/bullshitAI52/codex-cad-tutorial) | 参数化建模与 3D 打印相关教程和项目导航 |
-| [零售空间自动出方案](https://github.com/bullshitAI52/retail-auto-plan-design) | 零售布局规则、设计文档与自动化脚本原型 |
-| [AI 阅卷与作业辅导](https://github.com/bullshitAI52/smartgrader-v2) | OCR 识别、双模型批改与错题分析 |
-| [AI 智能查监控](https://github.com/bullshitAI52/VideoFrame) | 用自然语言筛选本地录像中的目标画面和时间线索 |
-| [视频配音与字幕处理](https://github.com/bullshitAI52/video-dubbing-editor) | 转写、翻译、配音、字幕与视频合成原型 |
+| [CAD 文字处理工具](https://github.com/bullshitAI52/cad-text-tools) | 图纸里的文字乱码、提不出来？它能批量修字体、把文字导出来，省得一个个手改 |
+| [AI + CAD 实操教程](https://github.com/bullshitAI52/codex-cad-tutorial) | 说一句话，AI 就把 3D 模型建出来、还能打印——这本手册手把手教，带现成例子照着做 |
+| [零售空间自动出方案](https://github.com/bullshitAI52/retail-auto-plan-design) | 输入店面大小、选个品牌，货架、收银台、试衣间自动摆好，直接出平面图，不用一张张手画 |
+| [AI 阅卷与作业辅导](https://github.com/bullshitAI52/smartgrader-v2) | 作业拍张照，它自动认字、判对错、讲错题，不用一页页手批 |
+| [AI 智能查监控](https://github.com/bullshitAI52/VideoFrame) | 录像太多翻不完？说一句想找什么画面，它帮你定位到具体时间 |
+| [视频配音与字幕处理](https://github.com/bullshitAI52/video-dubbing-editor) | 视频里的话自动转文字、翻译、换个声音配回去，还带双语字幕 |
 
 ## 🆕 近期项目
 
 | 项目 | 内容 |
 | --- | --- |
-| [er-ci-han-shu](https://github.com/bullshitAI52/er-ci-han-shu) | 二次函数入门互动页：拖动 a/b/c 滑杆看抛物线变化（GitHub Pages） |
-| [daily-divination-web](https://github.com/bullshitAI52/daily-divination-web) | 日常占卜网页版：单文件、浏览器本地真实排盘（GitHub Pages） |
-| [cards](https://github.com/bullshitAI52/cards) | 电子贺卡成品：按收卡人分目录部署（GitHub Pages） |
-| [kids-math-space](https://github.com/bullshitAI52/kids-math-space) | 小孩数学空间源码：知识卡卡墙与练习 |
-| [domain-migration-manager](https://github.com/bullshitAI52/domain-migration-manager) | 自研域名迁移 CLI：Cloudflare DNS + HTTPS + Nginx，带预览与回滚（MIT） |
-| [ai-price-agg](https://github.com/bullshitAI52/ai-price-agg) | AI 订阅与账号商品信息聚合比价 |
-| [yangmao-wall](https://github.com/bullshitAI52/yangmao-wall) | 优惠情报聚合与分类展示 |
+| [er-ci-han-shu](https://github.com/bullshitAI52/er-ci-han-shu) | 拖动滑杆就能看见抛物线怎么变，公式一步步跟着算，孩子一看就懂（GitHub Pages） |
+| [daily-divination-web](https://github.com/bullshitAI52/daily-divination-web) | 一个网页算八字、紫微，浏览器里本地算，不用注册、不用下载（GitHub Pages） |
+| [cards](https://github.com/bullshitAI52/cards) | 给朋友做的 3D 电子贺卡，能翻页、带音乐，发到微信里点开就能看（GitHub Pages） |
+| [kids-math-space](https://github.com/bullshitAI52/kids-math-space) | 88 张彩色数学知识卡，大字带图，点开能看能练 |
+| [domain-migration-manager](https://github.com/bullshitAI52/domain-migration-manager) | 网站换域名要改一堆设置，它打包成一条命令，还能先预览、改错了能回滚（MIT） |
+| [ai-price-agg](https://github.com/bullshitAI52/ai-price-agg) | 各处 AI 订阅的价格收集到一起比一比，买之前别买贵了 |
+| [yangmao-wall](https://github.com/bullshitAI52/yangmao-wall) | 优惠和免费资源自动收集成一面墙，没事翻翻捡便宜 |
 
 信息聚合类项目用于整理来源与展示信息，不代表对第三方商品或服务的背书。
 
